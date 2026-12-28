@@ -32,7 +32,6 @@ Key facts:
 ## Optional
 
 - [LICENSE.txt](LICENSE.txt): EPL-2.0 license text
-- [.github/workflows/build-dependabot.yml](.github/workflows/build-dependabot.yml): Dependabot PR build pipeline
 - [.github/workflows/bump-version.yml](.github/workflows/bump-version.yml): Version bump workflow
 - [.github/workflows/create-release-on-master.yml](.github/workflows/create-release-on-master.yml): Release creation on master merge
 - [.github/workflows/create-release-tagged.yml](.github/workflows/create-release-tagged.yml): Tagged release creation
