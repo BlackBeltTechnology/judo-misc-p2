@@ -3,7 +3,7 @@
 > An Eclipse P2 update site that repackages Maven Central artifacts as OSGi bundles, allowing Eclipse-based JUDO tooling to consume third-party libraries through the standard update-site mechanism.
 
 Key facts:
-- Java 17, Maven 3.9.4 (via `./mvnw` wrapper), POM-only packaging (no Java source code)
+- Java 21, Maven 3.9.4 (via `./mvnw` wrapper), POM-only packaging (no Java source code)
 - Uses p2-maven-plugin 2.0.0 to convert Maven artifacts into OSGi bundles and generate P2 repository metadata
 - Currently bundles Apache Commons Text 1.9 (with transitive dependencies) as a P2 feature
 - Output is a distributable ZIP containing a self-contained P2 repository
