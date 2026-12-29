@@ -5,7 +5,7 @@
 
 **Repository:** BlackBeltTechnology/judo-misc-p2
 **License:** Eclipse Public License 2.0 (EPL-2.0)
-**Java Version:** 17
+**Java Version:** 21
 **Build System:** Maven 3.9.4 with Maven Wrapper (`./mvnw`)
 
 1. This project creates an **Eclipse P2 update site** by repackaging Maven Central artifacts as OSGi bundles
@@ -53,7 +53,7 @@ judo-misc-p2/
 ### Build & Quality
 
 - **Maven 3.9.4** via wrapper (`./mvnw`)
-- **JaCoCo 0.8.8** for code coverage
+- **JaCoCo 0.8.16** for code coverage
 - **SonarQube** integration (sonar-maven-plugin 3.9.1.2184)
 - **maven-surefire-plugin 3.0.0-M7** for test execution
 
@@ -117,7 +117,7 @@ judo-misc-p2/
 ## Development Environment
 
 **Required:**
-- Java 17 JDK (Zulu distribution recommended)
+- Java 21 JDK (Zulu distribution recommended)
 - Maven 3.9+ (or use `./mvnw` wrapper)
 
 **No Java source code exists in this project.** It is purely a Maven POM project that orchestrates the p2-maven-plugin to generate an Eclipse update site.
