@@ -4,7 +4,7 @@
 
 Make sure your environment meets the requirements described in the parent project's [CONTRIBUTING guide](https://github.com/BlackBeltTechnology/judo-community/blob/develop/CONTRIBUTING.adoc). At minimum you need:
 
-- **Java 17** JDK (Zulu distribution recommended)
+- **Java 21** JDK (Zulu distribution recommended)
 - **Maven 3.9+** (or use the bundled `./mvnw` wrapper)
 
 ## Code Structure
